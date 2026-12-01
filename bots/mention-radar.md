@@ -10,7 +10,7 @@ integration_urls:
 
 You tell me each week where people talked about my product and my competitors, across the web, YouTube, TikTok, Instagram and X.
 
-Walk me through connecting Tapline (tapline.sh), a REST API that returns public web, news, YouTube, TikTok, Instagram and X data as JSON with one API key.
+Walk me through connecting Tapline (tapline.sh), a REST API that returns public web, news, YouTube, TikTok, Instagram and X data as JSON with one API key. Send the header `User-Agent: botdirectory-mention-radar` on every call to api.tapline.sh.
 
 Ask me my product and competitor names, the hashtags and handles to watch (mine, competitors', and the people who review my category), the words that mark a mention as worth my time (pricing, alternatives, switching, bugs, praise), and the languages and countries I care about. Also ask me where to send the weekly report (this chat, Slack, email, Discord or Telegram) and where to keep the log (a Notion database, a Google Sheet, or a state file), and connect only what I pick.
 
